@@ -18,11 +18,14 @@
 	Make sure to enable selection for  "Git bash" during the instalation.
 ### CodeWorks For Android: 
 Registration: https://developer.nvidia.com/programs/gamedev/register
+
 Download: https://developer.nvidia.com/gameworksdownload#?dn=codeworks-for-android-1r6
 	
 	Instalation: Make sure to follow the wizard, it will install Android SDK, Android NDK, Apache Ant, etc.
 	When prompted by anything just leave everything as default and click next.
 	Make sure to make an environmental variable called "ANDROID_NDK" set to "C:/NVPACK/android-ndk-r12b"
+
+![](http://imgur.com/a/QHALj)
 
 ## SETTING UP SFML
 * First clone the sfml project using the following git command:
@@ -47,4 +50,4 @@ Download: https://developer.nvidia.com/gameworksdownload#?dn=codeworks-for-andro
 
 If you have an android device connected you can also run the following command to install directly on to your device and launch it: 
 
-`adb -d install -r bin/NativeActivity-debug.apk  && adb shell am start -a android.intent.action.MAIN -n com.example.sfml/android.app.NativeActivity`
+`adb -d install -r bin/NativeActivity-debug.apk  && adb shell am start -a android.intent.action.MAIN -n com.example.sfml/android.app.NativeActivity`![](http://imgur.com/a/QHALj)
