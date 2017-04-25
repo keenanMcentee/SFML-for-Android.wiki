@@ -41,10 +41,11 @@ Download: https://developer.nvidia.com/gameworksdownload#?dn=codeworks-for-andro
 * Go to the root of the SFML directory and then go in to  `SFML\examples\android`
 
 * In here open your command window again (left shift  + right click) and then run the following commands:
-
 `android update project --path . --target 1`
 `ndk-build`
 `ant debug `
-Once succesfully run the apk file can be found in the "bin" folder under the name "NativeActivity-debug.apk"
+* Once succesfully run the apk file can be found in the "bin" folder under the name "NativeActivity-debug.apk"
+
 If you have an android device connected you can also run the following command to install directly on to your device and launch it: 
+
 `adb -d install -r bin/NativeActivity-debug.apk  && adb shell am start -a android.intent.action.MAIN -n com.example.sfml/android.app.NativeActivity`
